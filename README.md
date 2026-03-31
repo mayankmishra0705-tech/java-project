@@ -90,7 +90,7 @@ PortfolioTracker/
 ### Windows
 
 ```cmd
-git clone https://github.com/<your-username>/PortfolioTracker.git
+git clone https://github.com/mayankmishra0705/java project.git
 cd PortfolioTracker
 run.bat
 ```
@@ -104,7 +104,7 @@ If Java is installed but not in PATH, the script will find it automatically in c
 ### Linux / macOS
 
 ```bash
-git clone https://github.com/<your-username>/PortfolioTracker.git
+git clone https://github.com/mayankmishra0705/java project.git
 cd PortfolioTracker
 chmod +x run.sh
 ./run.sh
